@@ -1,0 +1,25 @@
+# Ignore Visual Studio temporary files, build results, and user-specific files
+
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# EF migrations
+**/Migrations/
+
+# NuGet
+*.nupkg
+
+# Test results
+TestResults/
+
+# dotnet
+*.db
+
+# Local secrets
+appsettings.*.json
